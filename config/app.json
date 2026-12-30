@@ -1,6 +1,8 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "Celengan",
+  "packageName": "com.web2apk.celenganuu6r",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "wake_lock"
+  ]
 }
